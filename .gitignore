@@ -1,0 +1,25 @@
+# 构建产物
+build/
+cmake-build-*/
+*.o
+*.so
+*.a
+
+# 模型与数据（体积大，不入库）
+models/*.onnx
+models/*.engine
+models/*.pt
+*.engine
+*.onnx
+*.bin
+
+# 运行产物
+result*.jpg
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+*.swp
+.DS_Store
+__pycache__/
+*.pyc
